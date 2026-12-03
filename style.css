@@ -1,0 +1,57 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#172033;background:#f7f9fc;line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,92%);margin:auto}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid #e5e9f0}
+.nav-wrap{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;letter-spacing:1px}
+nav{display:flex;gap:18px;align-items:center}
+nav a{font-size:13px;font-weight:600;color:#536074}
+nav a:hover{color:#2563eb}
+.menu-btn{display:none;border:0;background:none;font-size:25px}
+.hero{background:linear-gradient(135deg,#eef5ff,#f9fbff);padding:76px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.tag,.eyebrow{font-size:12px;font-weight:800;letter-spacing:1.5px;color:#2563eb}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:14px 0 20px}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:8px 0 16px}
+h3{margin:10px 0 8px}
+.lead{font-size:18px;color:#596579;max-width:650px}
+.buttons{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:12px 20px;border-radius:9px;font-weight:700;font-size:14px}
+.primary{background:#2563eb;color:#fff}.secondary{border:1px solid #cfd7e5;background:#fff}
+.hero-card{background:#fff;border:1px solid #e2e7ef;border-radius:18px;padding:20px;box-shadow:0 14px 35px rgba(24,39,75,.08)}
+.hero-card img{width:100%;display:block}
+.hero-note{display:flex;justify-content:space-between;gap:12px;padding:14px 4px 0;font-size:12px;color:#667085}
+.section{padding:75px 0}
+.section-heading{text-align:center;max-width:700px;margin:0 auto 38px}
+.section-heading p{color:#667085}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.card{background:#fff;border:1px solid #e2e7ef;border-radius:14px;padding:20px;min-height:245px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(24,39,75,.08)}
+.card .icon{font-size:28px}
+.card p{font-size:13px;color:#667085;margin-bottom:16px}
+.card a{font-size:13px;font-weight:700;color:#2563eb}
+.topic-section{padding:80px 0;background:#fff}
+.topic-section.alt{background:#eef3f8}
+.topic-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.topic-grid.reverse .topic-image{order:2}
+.topic-image{background:#f7f9fc;border-radius:18px;padding:18px;border:1px solid #e2e7ef}
+.topic-image img{width:100%;display:block}
+.topic-grid ul{margin:18px 0 20px;padding-left:20px;color:#596579}
+.research-box{border-left:4px solid #2563eb;background:#f4f7ff;padding:14px 16px;font-size:14px}
+.research{background:#f7f9fc}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.steps>div{background:#fff;border:1px solid #e2e7ef;border-radius:14px;padding:22px}
+.steps span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#2563eb;color:#fff;font-weight:800}
+.steps p{font-size:13px;color:#667085}
+.contact{padding:70px 0;background:#172033;color:#fff}
+.contact .eyebrow{color:#8eb5ff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.contact p{color:#c9d1df}
+.contact-card{background:#232e44;border:1px solid #3b465b;border-radius:14px;padding:24px}
+.contact-card p{margin:8px 0;color:#e3e8f0}
+footer{background:#0f1624;color:#aeb8c9;padding:18px 0;font-size:12px}
+.footer-wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;padding:15px 4%;border-bottom:1px solid #e5e9f0;flex-direction:column;align-items:flex-start}.menu-btn{display:block}.hero-grid,.topic-grid,.contact-grid{grid-template-columns:1fr}.topic-grid.reverse .topic-image{order:0}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{padding-top:50px}.section,.topic-section{padding:55px 0}.footer-wrap{flex-direction:column}}
